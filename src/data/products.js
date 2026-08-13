@@ -45,6 +45,37 @@ const products = [
     ],
     description: 'Authentic wood grain appearance with the durability of porcelain for high-traffic spaces.'
   }
+  ,
+  {
+    id: 'ceramic-metro',
+    name: 'Metro Ceramic 30x60',
+    category: 'Ceramic Tiles',
+    price: 34.0,
+    rating: 4.4,
+    sizes: ['30x60 cm', '20x50 cm'],
+    colors: ['Soft Beige', 'Warm Ivory'],
+    material: 'Ceramic',
+    finish: 'Matte',
+    images: [
+      'https://images.unsplash.com/photo-1581579182230-6f98b9e2b5a8?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=8'
+    ],
+    description: 'Durable ceramic tiles with clean lines and a soft matte surface for contemporary interiors.'
+  },
+  {
+    id: 'stone-urban',
+    name: 'Urban Stone 60x120',
+    category: 'Stone-Look Tiles',
+    price: 89.0,
+    rating: 4.7,
+    sizes: ['60x120 cm', '30x60 cm'],
+    colors: ['Charcoal', 'Warm Stone'],
+    material: 'Porcelain Stone-Look',
+    finish: 'Textured',
+    images: [
+      'https://images.unsplash.com/photo-1549187774-b4e9b0445b85?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=9'
+    ],
+    description: 'Stone-look porcelain with natural textures and contemporary format for open spaces.'
+  }
 ]
 
 export default products

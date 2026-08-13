@@ -38,6 +38,13 @@ body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica
 .price{font-weight:700}
 
 .types-page .filters{margin:1rem 0}
+.category-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;margin:1.2rem 0}
+.category-card{background:#fff;border-radius:8px;overflow:hidden;border:1px solid rgba(0,0,0,0.04);display:flex;flex-direction:column;cursor:pointer;padding:0}
+.category-card .cat-media{height:120px;background-size:cover;background-position:center}
+.category-card .cat-body{padding:0.8rem;display:flex;justify-content:space-between;align-items:center}
+.category-card h3{margin:0;font-size:1rem}
+.category-card .cat-action{color:var(--muted);font-size:0.9rem}
+.category-card.active{box-shadow:0 14px 36px rgba(17,18,23,0.08);transform:translateY(-4px)}
 .gallery img{width:100%;border-radius:6px;margin-bottom:0.6rem}
 .product-page .product-grid{display:grid;grid-template-columns:1fr 420px;gap:1.6rem}
 
