@@ -45,6 +45,37 @@ const products = [
     ],
     description: 'Authentic wood grain appearance with the durability of porcelain for high-traffic spaces.'
   }
+  ,
+  {
+    id: 'stone-urban',
+    name: 'Urban Stone 60x120',
+    category: 'Stone-Look Tiles',
+    price: 89.0,
+    rating: 4.7,
+    sizes: ['60x120 cm', '30x60 cm'],
+    colors: ['Warm Stone'],
+    material: 'Glazed Porcelain',
+    finish: 'Matte',
+    images: [
+      '/src/assets/images/stone-look-tiles.jpg'
+    ],
+    description: 'Contemporary stone-look tile with subtle variation and a durable matte finish.'
+  },
+  {
+    id: 'ceramic-mosaic',
+    name: 'Mosaic Ceramic Accent',
+    category: 'Ceramic',
+    price: 39.0,
+    rating: 4.5,
+    sizes: ['10x10 cm', '30x30 cm'],
+    colors: ['Soft Beige'],
+    material: 'Ceramic',
+    finish: 'Gloss',
+    images: [
+      '/src/assets/images/ceramic-tiles.jpg'
+    ],
+    description: 'Decorative ceramic mosaic suitable for feature walls and accents.'
+  }
 ]
 
 export default products

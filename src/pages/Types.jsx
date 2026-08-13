@@ -28,6 +28,17 @@ export default function Types(){
   return (
     <div className="container types-page">
       <h1>Types of Tiles</h1>
+      {/* Large gallery shown when user clicks Shop Tiles */}
+      <section className="types-gallery">
+        <div className="gallery-grid">
+          {products.map(p=> (
+            <div key={p.id} className="gallery-item">
+              <img src={p.images[0]} alt={p.name} />
+              <div className="gi-caption">{p.name}</div>
+            </div>
+          ))}
+        </div>
+      </section>
 
       <div className="category-grid">
         {categories.map(c=> (
