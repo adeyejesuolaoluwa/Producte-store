@@ -26,7 +26,7 @@ const products = [
     material: 'Glazed Porcelain',
     finish: 'Polished',
     images: [
-      'https://images.unsplash.com/photo-1586201375761-83865001e4b8?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=3'
+      '/src/assets/images/marble-look-tiles.jpg'
     ],
     description: 'Polished marble-look porcelain bringing luxurious reflections and natural patterning.'
   },
@@ -41,7 +41,7 @@ const products = [
     material: 'Porcelain Wood-Look',
     finish: 'Textured',
     images: [
-      'https://images.unsplash.com/photo-1505691723518-36a0b6b9b4c3?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=4'
+      '/src/assets/images/wood-look-tiles.jpg'
     ],
     description: 'Authentic wood grain appearance with the durability of porcelain for high-traffic spaces.'
   }
