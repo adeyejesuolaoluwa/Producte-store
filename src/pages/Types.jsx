@@ -3,11 +3,11 @@ import products from '../data/products'
 import ProductCard from '../components/ProductCard'
 import { CartContext } from '../App'
 
-import imgPorcelain from '../../Porcelain Tiles.jpg'
-import imgMarble from '../../Marble-Look Tiles.jpg'
-import imgStone from '../../Stone-Look Tiles.jpg'
-import imgWood from '../../Wood-Look Tiles.jpg'
-import imgCeramic from '../../Ceramic Tiles.jpg'
+import imgPorcelain from '../assets/images/porcelain-tiles.jpg'
+import imgMarble from '../assets/images/marble-look-tiles.jpg'
+import imgStone from '../assets/images/stone-look-tiles.jpg'
+import imgWood from '../assets/images/wood-look-tiles.jpg'
+import imgCeramic from '../assets/images/ceramic-tiles.jpg'
 
 const categories = ['Porcelain', 'Marble-Look Tiles', 'Stone-Look Tiles', 'Wood-Look Tiles', 'Ceramic']
 
