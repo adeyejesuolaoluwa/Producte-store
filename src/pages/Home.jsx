@@ -2,6 +2,8 @@ import React, { useContext } from 'react'
 import products from '../data/products'
 import ProductCard from '../components/ProductCard'
 import { CartContext } from '../App'
+import Trust from '../components/Trust'
+import Testimonials from '../components/Testimonials'
 
 export default function Home(){
   const { addToCart } = useContext(CartContext)
@@ -30,6 +32,10 @@ export default function Home(){
           {products.map(p=> <ProductCard key={p.id} p={p} onAdd={addToCart} />)}
         </div>
       </section>
+
+      <Trust />
+
+      <Testimonials />
     </div>
   )
 }

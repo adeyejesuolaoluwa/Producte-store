@@ -15,7 +15,10 @@ export default function Checkout(){
 
   return (
     <div className="container checkout-page">
-      <h1>Checkout</h1>
+      <div className="checkout-top">
+        <h1>Checkout</h1>
+        <div className="secure-note">🔒 Secure checkout — demo payment. Your data stays local in this demo.</div>
+      </div>
       <form className="checkout-grid" onSubmit={placeOrder}>
         <div className="checkout-left">
           <label>Full name<input value={form.name} onChange={e=>setForm({...form,name:e.target.value})} required /></label>
@@ -38,6 +41,10 @@ export default function Checkout(){
           <button className="btn block" type="submit">Place Order (Demo)</button>
         </aside>
       </form>
+      <section className="policies container">
+        <h3>Shipping & Returns</h3>
+        <p className="muted">Standard delivery: 3–7 business days. We offer a 14-day returns policy on unused tiles. For bulk orders, please contact our support for lead times.</p>
+      </section>
     </div>
   )
 }
