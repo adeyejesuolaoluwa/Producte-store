@@ -1,3 +1,9 @@
+import imgMarble from '../assets/images/marble-look-tiles.jpg'
+import imgWood from '../assets/images/wood-look-tiles.jpg'
+import imgStone from '../assets/images/stone-look-tiles.jpg'
+import imgCeramic from '../assets/images/ceramic-tiles.jpg'
+import imgPorcelain from '../assets/images/porcelain-tiles.jpg'
+
 const products = [
   {
     id: 'porcelain-aurum',
@@ -9,10 +15,7 @@ const products = [
     colors: ['Warm Ivory', 'Charcoal'],
     material: 'High-Grade Porcelain',
     finish: 'Matte',
-    images: [
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=1',
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=2'
-    ],
+    images: [imgPorcelain],
     description: 'A refined porcelain tile with subtle veining inspired by natural stone. Durable for floors and walls.'
   },
   {
@@ -25,9 +28,7 @@ const products = [
     colors: ['Elegant White'],
     material: 'Glazed Porcelain',
     finish: 'Polished',
-    images: [
-      '/src/assets/images/marble-look-tiles.jpg'
-    ],
+    images: [imgMarble],
     description: 'Polished marble-look porcelain bringing luxurious reflections and natural patterning.'
   },
   {
@@ -40,9 +41,7 @@ const products = [
     colors: ['Warm Stone', 'Soft Beige'],
     material: 'Porcelain Wood-Look',
     finish: 'Textured',
-    images: [
-      '/src/assets/images/wood-look-tiles.jpg'
-    ],
+    images: [imgWood],
     description: 'Authentic wood grain appearance with the durability of porcelain for high-traffic spaces.'
   }
   ,
@@ -56,9 +55,7 @@ const products = [
     colors: ['Warm Stone'],
     material: 'Glazed Porcelain',
     finish: 'Matte',
-    images: [
-      '/src/assets/images/stone-look-tiles.jpg'
-    ],
+    images: [imgStone],
     description: 'Contemporary stone-look tile with subtle variation and a durable matte finish.'
   },
   {
@@ -71,9 +68,7 @@ const products = [
     colors: ['Soft Beige'],
     material: 'Ceramic',
     finish: 'Gloss',
-    images: [
-      '/src/assets/images/ceramic-tiles.jpg'
-    ],
+    images: [imgCeramic],
     description: 'Decorative ceramic mosaic suitable for feature walls and accents.'
   }
 ]

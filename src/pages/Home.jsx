@@ -29,7 +29,9 @@ export default function Home(){
       <section id="collections" className="featured container">
         <h2>Featured Collections</h2>
         <div className="product-grid">
-          {products.map(p=> <ProductCard key={p.id} p={p} onAdd={addToCart} />)}
+          {products
+            .filter(p => ['marble-luxe','wood-essence','stone-urban'].includes(p.id))
+            .map(p=> <ProductCard key={p.id} p={p} onAdd={addToCart} />)}
         </div>
       </section>
 
